@@ -6,7 +6,7 @@
     "nextFut": 1145.25,
     "diffSpotFut": 1.8,
     "diffFutFut": 0.1,
-    "timestamp": "2026-11-28 21:18:31.174414"
+    "timestamp": "2026-11-29 02:19:01.858724"
   },
   {
     "symbol": "RELIANCE",
@@ -15,7 +15,7 @@
     "nextFut": 1408.87,
     "diffSpotFut": 1.8,
     "diffFutFut": 0.1,
-    "timestamp": "2026-11-28 21:18:32.290594"
+    "timestamp": "2026-11-29 02:19:03.035257"
   },
   {
     "symbol": "INFY",
@@ -24,7 +24,7 @@
     "nextFut": 1173.17,
     "diffSpotFut": 1.8,
     "diffFutFut": 0.1,
-    "timestamp": "2026-11-28 21:18:33.409929"
+    "timestamp": "2026-11-29 02:19:04.233118"
   },
   {
     "symbol": "TCS",
@@ -33,7 +33,7 @@
     "nextFut": 2621.38,
     "diffSpotFut": 1.8,
     "diffFutFut": 0.1,
-    "timestamp": "2026-11-28 21:18:34.517092"
+    "timestamp": "2026-11-29 02:19:05.440776"
   },
   {
     "symbol": "HDFCBANK",
@@ -42,6 +42,6 @@
     "nextFut": 873.54,
     "diffSpotFut": 1.8,
     "diffFutFut": 0.1,
-    "timestamp": "2026-11-28 21:18:35.631670"
+    "timestamp": "2026-11-29 02:19:06.630178"
   }
 ]
